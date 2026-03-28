@@ -1,0 +1,30 @@
+# Системные файлы Arch / Linux
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# PHP сессии и логи (чтобы не светить авторизацию)
+/tmp/
+sess_*
+*.log
+error_log
+php_errors.log
+
+# Папка с картинками, которые ты грузишь через админку 
+# (Обычно их не генерят в гит, чтобы репозиторий не весил тонну)
+#assets/img/*
+# Но оставим саму папку и заглушку
+#!assets/img/.gitkeep
+#!assets/img/placeholder.png
+#!assets/img/Leaf.svg
+
+# Конфиги редакторов
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Если используешь локальный сервер php
+.router.php

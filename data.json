@@ -1,0 +1,85 @@
+{
+    "tours": [
+        {
+            "title": "Alpine Trekking",
+            "category": "Adventure",
+            "price": 1200,
+            "image": "assets\/img\/card-1.png"
+        },
+        {
+            "title": "Sunset Kayaking",
+            "category": "Relax",
+            "price": 800,
+            "image": "assets\/img\/card-2.png"
+        },
+        {
+            "title": "Canyoning Adventure",
+            "category": "Adventure",
+            "price": 1500,
+            "image": "assets\/img\/card-3.png"
+        }
+    ],
+    "events": [
+        {
+            "title": "Explore Dubai's Hidden Gems",
+            "month": "September",
+            "price": 600,
+            "image": "assets\/img\/gems.png",
+            "text": "Discover breathtaking landscapes."
+        },
+        {
+            "title": "Safari Adventure",
+            "month": "November",
+            "price": 800,
+            "image": "assets\/img\/03.jpg",
+            "text": "Experience the wild beauty."
+        },
+        {
+            "title": "Alpine Adventure 2025",
+            "month": "October",
+            "price": 850,
+            "image": "assets\/img\/time.jpg",
+            "text": "Experience the thrill of the mountains."
+        },
+        {
+            "title": "Alpine Adventure 2025",
+            "month": "October",
+            "price": 850,
+            "image": "assets\/img\/04.jpg",
+            "text": "Experience the thrill of the mountains."
+        },
+        {
+            "title": "Новый тур",
+            "month": "hfghfhfУкажите месяц",
+            "price": 0,
+            "image": "assets\/img\/1774678470_1773518652.png",
+            "text": "Описание тура...sgsegsg"
+        }
+    ],
+    "reviews": [
+        {
+            "text": "TrailBliss made our family trip unforgettable!",
+            "name": "Sarah Thompson",
+            "avatar": "assets\/img\/author1.png",
+            "location": "California"
+        },
+        {
+            "text": "As a solo traveler, I was nervous about planning my trip.",
+            "name": "Michael Chen",
+            "location": "California",
+            "avatar": "assets\/img\/author2.png"
+        },
+        {
+            "text": "TrailBliss made our family trip unforgettable!",
+            "name": "Sarah Thompson",
+            "avatar": "assets\/img\/sarah.png",
+            "location": "California"
+        },
+        {
+            "text": "As a solo traveler, I was nervous about planning my trip.",
+            "name": "Michael Chen",
+            "avatar": "assets\/img\/michael.png",
+            "location": "California"
+        }
+    ]
+}
